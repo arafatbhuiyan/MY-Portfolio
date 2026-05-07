@@ -29,6 +29,16 @@ const Home = () => {
     }, speed);
     return () => clearTimeout(timer);
   }, [index, isDeleting]);
+  // ---------------------------
+
+
+  const handelDownloadCv = () =>{
+    alert("I didn't add a Cv")
+    
+  }
+
+
+
   return (
     
     <div className="relative bg-[#001219] w-full h-screen max-w-7xl mx-auto">
@@ -54,7 +64,7 @@ const Home = () => {
             experiences.
           </h3>
           <div className=" flex gap-4 mt-16">
-            <button className=" flex bg-[#02c39a] text-black px-7 py-3 rounded-md border border-[#02c39a] transition-all duration-300 ease-in-out hover:bg-transparent hover:text-[#02c39a] hover:shadow-lg active:scale-95">
+            <button onClick={handelDownloadCv} className=" flex bg-[#02c39a] text-black px-7 py-3 rounded-md border border-[#02c39a] transition-all duration-300 ease-in-out hover:bg-transparent hover:text-[#02c39a] hover:shadow-lg active:scale-95">
               Download CV <MdOutlineFileDownload size={25} className=" ml-3" />
             </button>
             <button className="bg-[#02c39a] text-black px-7 py-3 rounded-md border border-[#02c39a] transition-all duration-300 ease-in-out hover:bg-transparent hover:text-[#02c39a] hover:shadow-lg active:scale-95">

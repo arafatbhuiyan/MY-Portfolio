@@ -5,6 +5,7 @@ import Home from '../Home/Home';
 import About from '../About/About';
 import Skill from '../Skill/Skill';
 import Education from '../Education/Education';
+import Project from '../Project/Project';
 
 const Root = () => {
     return (
@@ -14,6 +15,7 @@ const Root = () => {
             <About></About>
             <Skill></Skill>
             <Education></Education>
+            <Project></Project>
         </div>
     );
 };

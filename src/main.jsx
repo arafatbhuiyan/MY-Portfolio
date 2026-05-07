@@ -10,7 +10,9 @@ import About from './Pages/About/About.jsx';
 import Education from './Pages/Education/Education.jsx';
 import Skill from './Pages/Skill/Skill.jsx';
 import Project from './Pages/Project/Project.jsx';
-import Contact from './Pages/Project/Contact/Contact.jsx';
+import Contact from './Pages/Contact/Contact.jsx';
+
+
 
 const router = createBrowserRouter([
   {
@@ -40,7 +42,8 @@ const router = createBrowserRouter([
       {
         path:"/contact",
         Component:Contact
-      },
+      }
+      
     ]
   },
 ]);

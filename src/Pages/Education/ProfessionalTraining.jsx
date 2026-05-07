@@ -3,31 +3,31 @@ import Chandpur from "../../Img/Chandpur.png"
 
 const ProfessionalTraining = () => {
   const ProfessionalTr = [
-    {
-      degree: "Complete Web Development Course",
-      institute: "Programming Hero",
-      year: "2024",
-      status: "Completed",
-      cgpa: "N/A",
-      img: "https://imglink.cc/cdn/UfIdnPnGQv.png",
-    },
-    {
-      degree: "React & Frontend Development",
-      institute: "Online Platform",
-      year: "2025",
-      status: "Ongoing",
-      cgpa: "N/A",
-      img: "https://i.ibb.co/7Q5cQ1d/education1.png",
-    },
-    {
-      degree: "Node.js & Backend Basics",
-      institute: "Self Learning",
-      year: "2025",
-      status: "Completed",
-      cgpa: "N/A",
-      img: "https://i.ibb.co/7Q5cQ1d/education1.png",
-    },
-  ];
+  {
+    degree: "Complete Web Development Course",
+    institute: "Programming Hero",
+    year: "2024",
+    status: "Completed",
+    cgpa: "N/A",
+    img: "https://imglink.cc/cdn/hWCPuVJrpj.png",
+  },
+  {
+  degree: "React & Frontend Development",
+  institute: "Offline Platform",
+  year: "2025",
+  status: "Ongoing",
+  cgpa: "N/A",
+  img: "https://imglink.cc/cdn/A_c02PvB4H.png",
+},
+  {
+    degree: "WEB DESIGN LEVEL-3",
+    institute: "NSDA",
+    year: "2025",
+    status: "Completed",
+    cgpa: "N/A",
+    img: "https://imglink.cc/cdn/Cj24W302kO.png",
+  },
+];
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-12 text-center">
@@ -50,10 +50,10 @@ const ProfessionalTraining = () => {
           >
             {/* Image */}
             <img
-              className="h-14 w-14 object-contain mb-4"
-              src={item.img}
-              alt={item.degree}
-            />
+  className="h-28 w-full object-cover mb-4 rounded-xl shadow"
+  src={item.img}
+  alt={item.degree}
+/>
 
             {/* Content */}
             <h3 className="font-semibold text-lg">{item.degree}</h3>
