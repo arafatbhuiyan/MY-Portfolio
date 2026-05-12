@@ -1,33 +1,33 @@
 import React from "react";
-import Chandpur from "../../Img/Chandpur.png"
+import Chandpur from "../../Img/Chandpur.png";
 
 const ProfessionalTraining = () => {
   const ProfessionalTr = [
-  {
-    degree: "Complete Web Development Course",
-    institute: "Programming Hero",
-    year: "2024",
-    status: "Completed",
-    cgpa: "N/A",
-    img: "https://imglink.cc/cdn/hWCPuVJrpj.png",
-  },
-  {
-  degree: "React & Frontend Development",
-  institute: "Offline Platform",
-  year: "2025",
-  status: "Ongoing",
-  cgpa: "N/A",
-  img: "https://imglink.cc/cdn/A_c02PvB4H.png",
-},
-  {
-    degree: "WEB DESIGN LEVEL-3",
-    institute: "NSDA",
-    year: "2025",
-    status: "Completed",
-    cgpa: "N/A",
-    img: "https://imglink.cc/cdn/Cj24W302kO.png",
-  },
-];
+    {
+      degree: "Complete Web Development Course",
+      institute: "Programming Hero",
+      year: "2024",
+      status: "Completed",
+      cgpa: "N/A",
+      img: "https://imglink.cc/cdn/hWCPuVJrpj.png",
+    },
+    {
+      degree: "React & Frontend Development",
+      institute: "Offline Platform",
+      year: "2025",
+      status: "Ongoing",
+      cgpa: "N/A",
+      img: "https://imglink.cc/cdn/A_c02PvB4H.png",
+    },
+    {
+      degree: "WEB DESIGN LEVEL-3",
+      institute: "NSDA",
+      year: "2025",
+      status: "Completed",
+      cgpa: "N/A",
+      img: "https://imglink.cc/cdn/Cj24W302kO.png",
+    },
+  ];
 
   return (
     <section className="max-w-7xl mx-auto px-6 py-12 text-center">
@@ -36,8 +36,8 @@ const ProfessionalTraining = () => {
         <h2 className="text-3xl font-bold">Advanced Courses & Training</h2>
         <p className="text-gray-600 mt-2">
           Here are the advanced courses and industry-focused training programs
-          <br />
-          I have completed to enhance my technical skills and practical experience.
+          <br />I have completed to enhance my technical skills and practical
+          experience.
         </p>
       </div>
 
@@ -50,10 +50,10 @@ const ProfessionalTraining = () => {
           >
             {/* Image */}
             <img
-  className="h-28 w-full object-cover mb-4 rounded-xl shadow"
-  src={item.img}
-  alt={item.degree}
-/>
+              className="h-28 w-full object-cover mb-4 rounded-xl shadow"
+              src={item.img}
+              alt={item.degree}
+            />
 
             {/* Content */}
             <h3 className="font-semibold text-lg">{item.degree}</h3>

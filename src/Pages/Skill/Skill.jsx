@@ -17,7 +17,7 @@ const skills = [
 
 const Skill = () => {
   return (
-    <section className="py-16 max-w-7xl mx-auto px-6">
+    <section id="skill" className="py-5 max-w-7xl mx-auto px-6">
       {/* Heading */}
       <div className="text-center mb-10">
         <h1 className="text-3xl font-bold">My Technical Skills</h1>

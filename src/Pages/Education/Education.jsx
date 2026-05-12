@@ -11,7 +11,7 @@ const education = [
     cgpa: "4.33 out of 5.00",
     img: "https://imglink.cc/cdn/UfIdnPnGQv.png",
   },
- 
+
   {
     degree: "Diploma in Computer Science & Technology",
     institute: "Brahmanbaria Polytechnic Institute",
@@ -28,19 +28,19 @@ const education = [
     cgpa: "N/A",
     img: "https://imglink.cc/cdn/oNzScgqrio.jpg",
   },
-//    {
-//     degree: "Higher Secondary Certificate (HSC)",
-//     institute: "Your College Name Here",
-//     year: "2019 - 2021",
-//     status: "Passed",
-//     cgpa: "N/A",
-//     img: "https://i.ibb.co/7Q5cQ1d/education2.png",
-//   },
+  //    {
+  //     degree: "Higher Secondary Certificate (HSC)",
+  //     institute: "Your College Name Here",
+  //     year: "2019 - 2021",
+  //     status: "Passed",
+  //     cgpa: "N/A",
+  //     img: "https://i.ibb.co/7Q5cQ1d/education2.png",
+  //   },
 ];
 
 const Education = () => {
   return (
-    <section className="bg-[#e5e5e5] py-16">
+    <section id="education" className="bg-[#e5e5e5] py-16">
       <div className="max-w-7xl mx-auto px-6">
         {/* Heading */}
         <div className="text-center mb-12">
@@ -60,10 +60,10 @@ const Education = () => {
             >
               {/* Image */}
               <img
-  className="h-40 w-full object-cover rounded-xl mb-4 shadow"
-  src={edu.img}
-  alt={edu.degree}
-/>
+                className="h-40 w-full object-cover rounded-xl mb-4 shadow"
+                src={edu.img}
+                alt={edu.degree}
+              />
 
               {/* Content */}
               <h3 className="text-lg font-semibold">{edu.degree}</h3>
@@ -73,13 +73,13 @@ const Education = () => {
               </p>
               <p className="font-medium mt-2">CGPA: {edu.cgpa}</p>
             </div>
-            
+
           ))}
         </div>
       </div>
       <ProfessionalTraining></ProfessionalTraining>
     </section>
-    
+
   );
 };
 
